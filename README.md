@@ -1,1 +1,1 @@
-# -job_application_tracker
+# job_application_tracker
